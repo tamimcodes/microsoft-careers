@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Microsoft Careers — Software Engineer</title>
+  <meta name="description" content="Apply for the Software Engineer position at Microsoft — Kuala Lumpur.">
+  <style>
+    :root{
+      --bg:#f3f6fb;
+      --primary:#0078d4;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --accent:#e6f2ff;
+      --maxw:980px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.5}
+    .container{max-width:var(--maxw);margin:32px auto;padding:20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#005a9e);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--primary)}
+
+    /* Cover Page (Hero Banner) */
+    .cover{
+      background:linear-gradient(120deg, #0078d4, #005a9e);
+      color:white;
+      padding:100px 20px;
+      text-align:center;
+      border-radius:var(--radius);
+      margin-bottom:30px;
+    }
+    .cover h1{
+      font-size:42px;
+      margin-bottom:10px;
+      letter-spacing:-0.5px;
+    }
+    .cover p{
+      font-size:18px;
+      max-width:720px;
+      margin:0 auto;
+      opacity:0.9;
+    }
+    .cover .btn{
+      margin-top:25px;
+      background:white;
+      color:#0078d4;
+      font-weight:700;
+      border:none;
+      padding:12px 22px;
+      border-radius:10px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+    .cover .btn:hover{
+      background:#e6f2ff;
+    }
+
+    .hero{
+      background:linear-gradient(90deg, rgba(0,120,212,0.06), rgba(0,120,212,0.02));
+      border-radius:var(--radius);
+      padding:28px;
+      display:flex;
+      gap:24px;
+      align-items:center;
+      margin-bottom:20px;
+    }
+    .hero .left{flex:1}
+    .eyebrow{color:var(--primary);font-weight:700;margin-bottom:8px}
+    h2{margin:0 0 8px;font-size:24px}
+    p.lead{margin:0;color:var(--muted)}
+    .cta{margin-top:14px}
+    .btn{background:var(--primary);color:white;padding:10px 16px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--primary);border:2px solid var(--primary)}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(9,30,66,0.06)}
+    .section h3{margin:0 0 8px}
+    .meta{display:flex;gap:12px;color:var(--muted);font-size:14px;margin-bottom:12px}
+    ul.resp{margin:8px 0 0;padding-left:18px}
+
+    form label{display:block;font-weight:600;margin:12px 0 6px}
+    input[type=text],input[type=email],textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;background:#fbfdff}
+    textarea{min-height:100px;resize:vertical}
+    .small{font-size:13px;color:var(--muted)}
+
+    .apply-box{position:sticky;top:24px}
+    .apply-box .card{padding:16px}
+    .file-info{font-size:13px;color:var(--muted);margin-top:6px}
+
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .apply-box{position:static}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">MS</div>
+        <div>
+          <div style="font-weight:800">Microsoft Careers</div>
+          <div style="font-size:13px;color:var(--muted)">Empowering every person and organization</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- COVER PAGE -->
+    <section class="cover">
+      <h1>Join Microsoft Malaysia</h1>
+      <p>Shape the future through innovation, collaboration, and technology. Explore your potential with Microsoft — where your ideas make an impact globally.</p>
+      <button class="btn" id="scrollToJob">Explore Opportunities</button>
+    </section>
+
+    <!-- Job Section -->
+    <section class="hero" id="careers">
+      <div class="left">
+        <div class="eyebrow">Now Hiring</div>
+        <h2>Software Engineer — Kuala Lumpur</h2>
+        <p class="lead">We’re looking for passionate software engineers who thrive on solving complex problems and building impactful solutions for millions of users.</p>
+        <div class="cta">
+          <button class="btn" id="jumpApply">Apply Now</button>
+          <button class="btn secondary" onclick="window.scrollTo(0,document.body.scrollHeight)">Contact</button>
+        </div>
+      </div>
+      <div style="width:320px">
+        <div class="card" style="padding:12px;">
+          <div style="font-weight:800">Role Snapshot</div>
+          <div class="meta" style="margin-top:6px">
+            <div>📍 Kuala Lumpur</div>
+            <div>💼 Full-time</div>
+            <div>💻 On-site / Hybrid</div>
+          </div>
+          <div class="small">Deadline to apply: <strong>Nov 5, 2025</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <main>
+        <div class="card section" id="about">
+          <h3>About the role</h3>
+          <p class="small">As a Software Engineer at Microsoft, you’ll collaborate with global teams to design, build, and ship world-class software. This is a role for creative thinkers who love challenges, innovation, and real-world impact.</p>
+          
+          <h4 style="margin-top:12px">Responsibilities</h4>
+          <ul class="resp">
+            <li>Design, code, and maintain scalable applications using modern technologies.</li>
+            <li>Collaborate with cross-functional teams in an agile environment.</li>
+            <li>Debug, analyze, and optimize performance issues.</li>
+            <li>Participate in system architecture discussions and code reviews.</li>
+            <li>Contribute innovative ideas that shape future Microsoft products.</li>
+          </ul>
+
+          <h4 style="margin-top:12px">Requirements</h4>
+          <ul class="resp">
+            <li>Bachelor’s degree in Computer Science, Software Engineering, or related field.</li>
+            <li>Strong understanding of OOP, data structures, and algorithms.</li>
+            <li>Proficiency in one or more programming languages (C++, C#, Java, or Python).</li>
+            <li>Excellent teamwork and communication skills.</li>
+          </ul>
+
+          <h4 style="margin-top:12px">Preferred</h4>
+          <ul class="resp">
+            <li>Experience with cloud services (Azure preferred).</li>
+            <li>Familiarity with version control systems (GitHub).</li>
+            <li>Passion for learning and building user-focused solutions.</li>
+          </ul>
+        </div>
+
+        <div class="card section" style="margin-top:14px">
+          <h3>Selection Process</h3>
+          <ol style="padding-left:18px">
+            <li>Online application review</li>
+            <li>Technical interview (coding & problem-solving)</li>
+            <li>Team/Manager interview</li>
+            <li>Final HR discussion</li>
+          </ol>
+          <p class="small">Microsoft is an equal opportunity employer. We welcome candidates from diverse backgrounds and perspectives.</p>
+        </div>
+
+      </main>
+
+      <aside class="apply-box">
+        <div class="card">
+          <div style="font-weight:800;margin-bottom:8px">Apply for this role</div>
+          <form id="applyForm">
+            <label for="name">Full name</label>
+            <input id="name" type="text" placeholder="Your full name" required>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+
+            <label for="phone">Contact number</label>
+            <input id="phone" type="text" placeholder="+60 12-345 6789">
+
+            <label for="study">Education / Qualification</label>
+            <input id="study" type="text" placeholder="Degree & university">
+
+            <label for="lang">Programming languages</label>
+            <input id="lang" type="text" placeholder="C++, Java, Python">
+
+            <label for="why">Why do you want to join Microsoft? <span class="small">(max 300 chars)</span></label>
+            <textarea id="why" maxlength="300" placeholder="Tell us briefly..."></textarea>
+
+            <label for="cv">Upload resume (PDF)</label>
+            <input id="cv" type="file" accept="application/pdf">
+            <div class="file-info" id="fileInfo">No file chosen</div>
+
+            <div style="margin-top:12px;display:flex;gap:10px">
+              <button type="submit" class="btn">Submit application</button>
+              <button type="button" class="btn secondary" id="resetBtn">Reset</button>
+            </div>
+          </form>
+
+          <div id="message" style="display:none;margin-top:12px;padding:10px;background:var(--accent);border-radius:8px"></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="contact">
+      <div class="small">© 2025 Microsoft Corporation. This page is a student project for an HRM assignment.</div>
+      <div class="small" style="margin-top:8px">Contact: careers@example.edu | Phone: +60 3-5555-0101</div>
+    </footer>
+  </div>
+
+  <script>
+    const cv = document.getElementById('cv');
+    const fileInfo = document.getElementById('fileInfo');
+    const form = document.getElementById('applyForm');
+    const msg = document.getElementById('message');
+    const resetBtn = document.getElementById('resetBtn');
+    const jumpApply = document.getElementById('jumpApply');
+    const scrollToJob = document.getElementById('scrollToJob');
+
+    scrollToJob.addEventListener('click', ()=> {
+      document.querySelector('#careers').scrollIntoView({behavior:'smooth'});
+    });
+
+    jumpApply.addEventListener('click', ()=> {
+      document.querySelector('.apply-box').scrollIntoView({behavior:'smooth'});
+    });
+
+    cv.addEventListener('change', ()=> {
+      const f = cv.files[0];
+      fileInfo.textContent = f ? f.name + ' (' + Math.round(f.size/1024) + ' KB)' : 'No file chosen';
+    });
+
+    resetBtn.addEventListener('click', ()=> {
+      form.reset(); 
+      fileInfo.textContent='No file chosen'; 
+      msg.style.display='none';
+    });
+
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      if(!name || !email){
+        showMessage('Please complete name and email fields.', true);
+        return;
+      }
+      const payload = {
+        name, email, phone:document.getElementById('phone').value.trim(), 
+        study:document.getElementById('study').value.trim(), 
+        lang:document.getElementById('lang').value.trim(), 
+        why:document.getElementById('why').value.trim()
+      };
+
+      showMessage('Application submitted — thank you! We will contact shortlisted applicants via email.', false);
+
+      const blob = new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = (name || 'application') + '_application.json';
+      a.style.display='none'; document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    function showMessage(text, isError){
+      msg.style.display='block'; msg.textContent = text;
+      msg.style.background = isError ? '#ffe6e6' : 'var(--accent)';
+      if(!isError) setTimeout(()=>{ msg.style.display='none' }, 6000);
+    }
+  </script>
+</body>
+</html>
